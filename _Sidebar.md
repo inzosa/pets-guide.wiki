@@ -15,5 +15,7 @@
 <summary>🤔할일</summary>
 <div markdown="1">
 
+* [fetch() -> axios() 변경]()
+
 </div>
 </details>
