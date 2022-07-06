@@ -12,7 +12,7 @@
 </details>
 
 <details>
-<summary>😱배운것들</summary>
+<summary>🤔할일</summary>
 <div markdown="1">
 
 </div>
