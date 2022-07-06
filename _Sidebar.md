@@ -4,6 +4,7 @@
 
 * [foreach() vs map()](https://github.com/inzosa/pets-guide/wiki/foreach()-vs-map())
 * [forwardRef](https://github.com/inzosa/pets-guide/wiki/forwardRef)
+* [styled components extend](https://github.com/inzosa/pets-guide/wiki/styled-components-extend)
 
 </div>
 </details>
